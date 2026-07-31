@@ -1,0 +1,6 @@
+{
+  "name": "Vardha Delivery - Fresh Fruits & Vegetables",
+  "description": "Fresh fruits and vegetables delivery application serving Vadavalli area with WhatsApp order integration, backend product management, QR payments, and delivery tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
